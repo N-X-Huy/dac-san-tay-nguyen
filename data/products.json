@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Cà phê Buôn Ma Thuột",
+    "description": "Cà phê rang xay nguyên chất, đậm đà hương vị cao nguyên.",
+    "price": 120000,
+    "unit": "500g",
+    "image": "assets/images/ca-phe.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Mật ong rừng Tây Nguyên",
+    "description": "Mật ong nguyên chất thu hoạch từ rừng tự nhiên.",
+    "price": 250000,
+    "unit": "1 lít",
+    "image": "assets/images/mat-ong.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Hồ tiêu Chư Sê",
+    "description": "Hồ tiêu đen cay nồng, nổi tiếng vùng đất đỏ bazan.",
+    "price": 150000,
+    "unit": "1 kg",
+    "image": "assets/images/ho-tieu.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Ca cao Đắk Lắk",
+    "description": "Hạt ca cao lên men tự nhiên, hương thơm đặc trưng.",
+    "price": 180000,
+    "unit": "1 kg",
+    "image": "assets/images/ca-cao.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Rượu cần Tây Nguyên",
+    "description": "Rượu cần truyền thống, gắn liền với văn hóa cồng chiêng.",
+    "price": 200000,
+    "unit": "1 bình",
+    "image": "assets/images/ruou-can.jpg"
+  }
+]
