@@ -1,0 +1,17 @@
+{
+  "name": "dac-san-tay-nguyen",
+  "version": "1.0.0",
+  "description": "Website giới thiệu các đặc sản tiêu biểu của vùng Tây Nguyên.",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server ."
+  },
+  "keywords": [
+    "tay-nguyen",
+    "dac-san",
+    "website",
+    "bai-thuc-hanh"
+  ],
+  "author": "",
+  "license": "MIT"
+}
